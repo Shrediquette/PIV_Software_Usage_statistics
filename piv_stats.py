@@ -676,6 +676,23 @@ SOFTWARE = [
         "active_since": 2024,
         "note": 'Exact phrase "PIV-MyoMonitor" + PIV phrase',
     },
+    {
+        "id": "revealer_rflow",
+        "name": "Revealer RFlow",
+        "category": "Commercial",
+        "developer": "HF Agile Device Co., Ltd. (Revealer)",
+        "url": "https://www.revealerhighspeed.com/products/particle-image-velocimetry-piv-measurement-system/",
+        "color": "#546E7A",
+        # PIV software bundled with Revealer PIV systems (2D2C, stereo, tomo,
+        # micro).  Bare "RFlow" also matches "RFlow" = regurgitant flow in a
+        # cardiology paper, so the brand "Revealer" is required.  Empirical
+        # (2016-2025): with Revealer = 5 (clean, all 2023+); adding company
+        # names "Agile Device" / "Fuhuang" finds no more RFlow papers.
+        "fulltext_query": '("RFlow" OR "RFlow4" OR "RFlow 4") AND "Revealer" AND "particle image velocimetry"',
+        "cite_ids": [],
+        "active_since": 2023,
+        "note": '("RFlow" | "RFlow4" | "RFlow 4") AND brand "Revealer" + PIV phrase',
+    },
 ]
 
 # ---------------------------------------------------------------------------
